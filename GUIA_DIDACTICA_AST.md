@@ -60,3 +60,9 @@ chmod +x configurar_teclado.sh
 - **dry-run**: simulación que nun cambia nada.
 
 Pa más contestu: A Bash-automated script designed to select and configure the default keyboard layout on GNU/Linux Debian family distributions (Debian GNU/Linux, Ubuntu, Deepin and derivatives). If keyboard packages or associated language packages for the selected layout are not installed, the script automatically detects, downloads and installs them, applying changes at system level and offering the user the opti.
+
+## Apéndiz: Windows
+
+1. Instala WSL2 con `wsl --install` y trabaya dende la distro Ubuntu.
+2. Pa sincronizar espeyos dende PowerShell, define `GITLAB_TOKEN` o `GH_TOKEN` y executa’l `.ps1` correspondiente en `scripts/`.
+3. Comprueba’l resultáu con `git status` y `git ls-remote` en dambes plataformes.
