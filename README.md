@@ -1,4 +1,9 @@
-# ⌨️ Universal Keyboard and Language Configurator for Debian, Ubuntu and Deepin
+# Mirror Status
+- GitHub: https://github.com/BENDER35/script_teclado
+- GitLab: https://gitlab.com/BENDER_5000/script_teclado
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 A Bash-automated script designed to select and configure the default keyboard layout on GNU/Linux Debian family distributions (**Debian GNU/Linux**, **Ubuntu**, **Deepin** and derivatives). If keyboard packages or associated language packages for the selected layout are not installed, the script automatically detects, downloads and installs them, applying changes at system level and offering the user the option to restart the computer to consolidate the modifications.
 

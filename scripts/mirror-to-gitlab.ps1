@@ -14,7 +14,7 @@ function Assert-LastExit {
 }
 
 if (-not $env:GITLAB_TOKEN) { throw "Define GITLAB_TOKEN (secreto/variable local)" }
-if (-not $GitlabRepo) { $GitlabRepo = "bender_5000/script_teclado.git" }
+if (-not $GitlabRepo) { $GitlabRepo = "BENDER_5000/script_teclado.git" }
 
 $url = "https://oauth2:$($env:GITLAB_TOKEN)@gitlab.com/$GitlabRepo"
 $remote = "gitlab-mirror"
